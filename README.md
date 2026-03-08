@@ -68,16 +68,6 @@ Multimedia framework required by Whisper to process audio files.
 
 ------------------------------------------------------------------------
 
-## Project Structure
-
-speech-recognition-project/ │ ├── README.md ├──
-speech_recognition_notebook.ipynb │ ├── audio/ │ ├── speech_01.wav │ ├──
-filtered_speech_01.wav │ └── output.wav │ ├── recordings/ │ ├──
-recording_01.wav │ ├── recording_02.wav │ └── ... │ └──
-transcriptions.csv
-
-------------------------------------------------------------------------
-
 # Prerequisites & Installation — Speech Recognition Project
 
 This section lists **complete, in-depth prerequisite steps** and installation commands for all libraries and external tools required by the project you provided (based on the transcript). Follow the steps closely for Windows, macOS, or Linux. Use a Conda environment for best reproducibility.
